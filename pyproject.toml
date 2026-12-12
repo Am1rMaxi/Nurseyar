@@ -5,7 +5,6 @@ version = "1.0.0"
 description = "Nurseyar Telegram Bot"
 requires-python = ">=3.13"
 dependencies = [
-    "flask",
     "httpx"
 ]
 
