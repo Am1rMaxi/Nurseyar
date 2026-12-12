@@ -1,6 +1,4 @@
-
 {
-  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "nurseyar",
   "main": "src/entry.py",
   "compatibility_date": "2026-12-11",
