@@ -2,14 +2,15 @@
 [project]
 name = "nurseyar-cloudflare"
 version = "1.0.0"
-description = "Nurseyar Telegram bot on Cloudflare Python Workers"
+description = "Nurseyar Telegram Bot"
 requires-python = ">=3.13"
 dependencies = [
-    "httpx",
+    "flask",
+    "httpx"
 ]
 
 [dependency-groups]
 dev = [
     "workers-py",
-    "workers-runtime-sdk",
+    "workers-runtime-sdk"
 ]
