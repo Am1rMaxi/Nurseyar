@@ -1,3 +1,4 @@
+
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "nurseyar",
@@ -7,7 +8,7 @@
   "kv_namespaces": [
     {
       "binding": "BOT_STATE",
-      "id": "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
+      "id": "c27c6f9de45841ada2b880c29a2fa73c"
     }
   ]
 }
